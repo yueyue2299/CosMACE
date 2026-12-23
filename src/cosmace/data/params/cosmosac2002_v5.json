@@ -1,0 +1,37 @@
+{
+ "name": "COSMO-SAC 2002",
+ "model": "COSMO-SAC 2002 (Lin & Sandler 2002), one sigma-profile",
+ "surfaces": "COSMO protocol v5: ORCA 6 C-PCM (epsilon 1e6, Gaussian charges, SwIG surface, 5 points/A^2), wB97M-V/def2-TZVP (RIJCOSX), cavity radius table v5 (cosmace.surface.RADII_V5); sigma = outlying-charge-corrected screening charge / segment area",
+ "fitted_to": "VLE139: binary vapour-liquid equilibria of 139 compounds",
+ "parameters": {
+  "a_eff_A2": 5.962593,
+  "a_hb_A2": 19.086278,
+  "f_pol": 0.6932,
+  "sigma_hb": 0.0084
+ },
+ "derived": {
+  "c_es": 12712.07879489621,
+  "c_hb_full": 72802.3997766327,
+  "K": 1259.5205950658071,
+  "K_definition": "1.07 * sqrt(4 pi) * 332.06 (kcal/mol A^2 / e^2 units)"
+ },
+ "exchange_energy": "dW(sm, sn) = c_es * 0.5 (sm + sn)^2 + c_hb_full * 0.5 max(0, s_acc - sigma_hb) min(0, s_don + sigma_hb), c_es = f_pol K a_eff^1.5, c_hb_full = f_pol K a_hb^1.5",
+ "ln_gamma": "ln g_i = sum_s p_i(s)[ln G_mix(s) - ln G_i(s)] / a_eff + ln g_i^SG, p_i = p(sigma) A (A^2)",
+ "sigma_grid": {
+  "min": -0.05,
+  "max": 0.05,
+  "step": 0.001,
+  "points": 101,
+  "binning": "linear split between the two neighbouring grid points"
+ },
+ "averaging": {
+  "form": "COSMO-SAC 2002: w_uv = r_u^2 r_av^2/(r_u^2+r_av^2) exp(-f_decay d_uv^2/(r_u^2+r_av^2)), r_u^2 = a_u/pi, r_av^2 = a_eff/pi",
+  "f_decay": 3.571064
+ },
+ "gas_constant_kcal_mol_K": 0.001987,
+ "combinatorial": {
+  "form": "Staverman-Guggenheim: ln g = 1 - r + ln r - z (A/A_ref)(1 - r/q + ln(r/q)), r = V/sum(x V), q = A/sum(x A); A, V = cavity area / volume",
+  "z": 5.0,
+  "A_ref_A2": 79.531954
+ }
+}

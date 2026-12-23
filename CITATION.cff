@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use CosMACE, please cite it as below (the journal reference will be added on publication)."
+title: "CosMACE: COSMO surfaces, sigma-profiles and dielectric energies at DFT quality from MACE-OMol features"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/yueyue2299/CosMACE"
+authors:
+  - family-names: Yang
+    given-names: Yue

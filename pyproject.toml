@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cosmace"
+version = "1.0.0"
+description = "CosMACE: DFT-quality COSMO surfaces, sigma-profiles and dielectric energies from a model on frozen MACE-OMol features"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Yue Yang" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.15",          # scipy.integrate.lebedev_rule
+    "torch>=2.2",
+    "mace-torch==0.3.16",   # MACE-OMol model classes and the interaction / product blocks of the adapter
+    "e3nn==0.4.4",
+    "ase>=3.23",            # MACE-OMol geometry relaxation
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+cosmace = "cosmace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cosmace = ["data/*.pt", "data/params/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+    "ignore:You are using `torch.load` with `weights_only=False`:FutureWarning",
+    "ignore:The TorchScript type system doesn't support instance-level annotations:UserWarning",
+]

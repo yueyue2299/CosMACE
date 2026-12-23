@@ -1,0 +1,8 @@
+# water, relaxed with MACE-OMol first:  cosmace run water.inp
+charge 0
+opt
+coords
+O   0.0000  0.0000  0.0000
+H   0.9584  0.0000  0.0000
+H  -0.2400  0.9279  0.0000
+end
