@@ -9,8 +9,12 @@ CosMACE cannot run without it, so any use of the CosMACE weights is bound by the
 downloaded from the authors' release (https://github.com/ACEsuit/mace-foundations, release `mace_omol_0`) only when
 you run `cosmace download-omol --accept-license`; this package checks its sha256
 (`9b64b4fd5153ca578c694abc57806d8111050de6ff652e695c9b525bc4d36469`). Cite: Batatia et al., "A foundation model for
-atomistic materials chemistry", arXiv:2401.00096; Levine et al., "The Open Molecules 2025 (OMol25) dataset",
-arXiv:2505.08762.
+atomistic materials chemistry", arXiv:2401.00096.
+
+## Training data, not distributed with this package
+
+**OMol25** (Levine et al., "The Open Molecules 2025 (OMol25) dataset", arXiv:2505.08762), CC BY 4.0: MACE-OMol was
+trained on it, and part of the structures CosMACE was trained on come from it (see `MODEL_CARD.md`).
 
 ## Python dependencies (installed by pip)
 
