@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use CosMACE, please cite it as below (the journal reference will be added on publication)."
+message: "If you use CosMACE, please cite the paper below (the journal reference will be added on publication)."
 title: "CosMACE: COSMO surfaces, sigma-profiles and dielectric energies at DFT quality from MACE-OMol features"
 version: 1.0.0
 license: MIT
@@ -7,3 +7,18 @@ repository-code: "https://github.com/yueyue2299/CosMACE"
 authors:
   - family-names: Yang
     given-names: Yue
+preferred-citation:
+  type: article
+  title: "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network"
+  authors:
+    - family-names: Yang
+      given-names: Yue
+    - family-names: Hsu
+      given-names: Hsuan-Hao
+    - family-names: Lin
+      given-names: Shiang-Tai
+  year: 2026
+  month: 12
+  journal: "arXiv preprint arXiv:2612.40956"
+  doi: 10.48550/arXiv.2612.40956
+  url: "https://arxiv.org/abs/2612.40956"

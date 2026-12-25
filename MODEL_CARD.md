@@ -126,4 +126,4 @@ potentials of all 139 VLE-set compounds in about 12 s.
 ## Licence and use
 
 Code and weights: MIT. CosMACE needs MACE-OMol, which is licensed for non-commercial use only (ASL); see
-`THIRD_PARTY_NOTICES.md`. Citation: Y. Yang, CosMACE (paper in preparation; `CITATION.cff`), MACE-OMol and OMol25.
+`THIRD_PARTY_NOTICES.md`. Citation: the CosMACE paper (Yang, Hsu and Lin, arXiv:2612.40956; `CITATION.cff`), MACE-OMol and OMol25.

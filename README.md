@@ -164,7 +164,21 @@ are not distributed.
 
 ## Citation and licence
 
-Please cite the CosMACE paper (Y. Yang, in preparation; see `CITATION.cff`), MACE-OMol (Batatia et al., arXiv:2401.00096) and OMol25 (Levine et
+Please cite the CosMACE paper ([arXiv:2612.40956](https://arxiv.org/abs/2612.40956)):
+
+```bibtex
+@misc{yang2026cosmace,
+      title={DFT-level continuum solvation from small molecules to proteins with an equivariant neural network},
+      author={Yue Yang and Hsuan-Hao Hsu and Shiang-Tai Lin},
+      year={2026},
+      eprint={2612.40956},
+      archivePrefix={arXiv},
+      primaryClass={physics.chem-ph},
+      url={https://arxiv.org/abs/2612.40956},
+}
+```
+
+Please also cite MACE-OMol (Batatia et al., arXiv:2401.00096) and OMol25 (Levine et
 al., arXiv:2505.08762); for tSAC also TeNNet-SAC (Yang & Lin, J. Chem. Inf. Model. 2025,
 doi:10.1021/acs.jcim.5c01804). Code and weights: MIT (see `LICENSE`); MACE-OMol: ASL, non-commercial
 (`THIRD_PARTY_NOTICES.md`).
