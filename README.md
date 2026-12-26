@@ -11,6 +11,12 @@ accuracy, cost and limitations.
 The package also contains COSMO-SAC 2002, 2010 and DHB with their parameter sets fitted on protocol-v5 surfaces,
 and the tSAC activity-coefficient model.
 
+## Try it in the browser
+
+**[CosMACE web app](https://huggingface.co/spaces/stlin/cosmace)** (Hugging Face): enter a SMILES or a common name to
+see the σ-surface and σ-profile, or two or more components for activity coefficients and NRTL parameters. Nothing to
+install. Up to 60 atoms, for academic, non-commercial use only, because it runs MACE-OMol.
+
 ## Install
 
 Python ≥ 3.10. Install into a new environment (conda shown; any virtual environment works). PyTorch and the other
